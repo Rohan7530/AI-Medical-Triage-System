@@ -1,0 +1,83 @@
+# Medical Triage MCP Server + LangGraph Integration
+
+A comprehensive medical triage system that combines MCP (Model Context Protocol) server capabilities with LangGraph workflows for intelligent patient assessment and appointment booking.
+
+## Features
+
+- **MCP Server**: Exposes medical resources and tools for AI agents
+- **LangGraph Workflow**: Orchestrates the complete triage process
+- **Medical Knowledge Base**: Symptoms, conditions, and triage protocols
+- **Doctor Database**: Available doctors and specialists
+- **Appointment System**: Booking and availability management
+- **Notification System**: Patient communication
+
+## Project Structure
+
+```
+Medical_mcp/
+├── src/
+│   ├── mcp_server/
+│   │   ├── __init__.py
+│   │   ├── server.py
+│   │   ├── resources.py
+│   │   └── tools.py
+│   ├── langgraph_workflow/
+│   │   ├── __init__.py
+│   │   ├── workflow.py
+│   │   ├── nodes.py
+│   │   └── state.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── data_models.py
+│   └── utils/
+│       ├── __init__.py
+│       └── helpers.py
+├── tests/
+├── examples/
+├── requirements.txt
+├── main.py
+└── README.md
+```
+
+## Installation
+
+1. Create a Python 3.12 virtual environment:
+```bash
+python3.12 -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+3. Make sure Ollama is running with the llama3:8b model:
+```bash
+ollama pull llama3:8b
+ollama serve
+```
+
+## Usage
+
+Run the main application:
+```bash
+python main.py
+```
+
+## Architecture
+
+The system follows a modular architecture:
+
+1. **MCP Server** (`src/mcp_server/`): Handles medical resources and tools
+2. **LangGraph Workflow** (`src/langgraph_workflow/`): Orchestrates the triage process
+3. **Data Models** (`src/models/`): Defines data structures
+4. **Utilities** (`src/utils/`): Helper functions
+
+## Workflow
+
+1. Parse patient symptoms
+2. Assess triage urgency using medical knowledge
+3. Find appropriate doctors
+4. Book appointments
+5. Send notifications

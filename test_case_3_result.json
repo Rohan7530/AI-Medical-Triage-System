@@ -1,0 +1,132 @@
+{
+  "patient_input": "I have been having abdominal pain for the last 2 days with some nausea",
+  "patient_age": 35,
+  "patient_location": "Noida",
+  "parsed_symptoms": {
+    "chief_complaint": "general_symptoms",
+    "symptoms": [
+      "I have been having abdominal pain for the last 2 days with some nausea"
+    ],
+    "severity": "moderate",
+    "duration": "recent",
+    "additional_notes": "LLM parsing failed, using fallback"
+  },
+  "triage_assessment": {
+    "urgency_level": "high",
+    "condition": "chest_pain",
+    "red_flags": [
+      "crushing pain",
+      "radiation to arm",
+      "shortness of breath",
+      "sweating"
+    ],
+    "differential_diagnosis": [
+      "MI",
+      "angina",
+      "PE",
+      "pneumothorax",
+      "aortic dissection"
+    ],
+    "recommendation": "immediate_care",
+    "confidence_score": 0.8,
+    "reasoning": "Matched condition: chest_pain with high urgency"
+  },
+  "recommended_doctors": [
+    {
+      "id": "doc_001",
+      "name": "Dr. Raj Sharma",
+      "specialty": "Cardiology",
+      "hospital": "Apollo Hospital Delhi",
+      "location": {
+        "lat": 28.5355,
+        "lng": 77.391
+      },
+      "availability": [
+        "09:00-17:00"
+      ],
+      "consultation_fee": 1200,
+      "rating": 4.8,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "experience_years": 15,
+      "distance_km": 24.0
+    }
+  ],
+  "selected_doctor": {
+    "id": "doc_001",
+    "name": "Dr. Raj Sharma",
+    "specialty": "Cardiology",
+    "hospital": "Apollo Hospital Delhi",
+    "location": {
+      "lat": 28.5355,
+      "lng": 77.391
+    },
+    "availability": [
+      "09:00-17:00"
+    ],
+    "consultation_fee": 1200,
+    "rating": 4.8,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "experience_years": 15,
+    "distance_km": 24.0
+  },
+  "appointment_booking": {
+    "success": true,
+    "booking_id": "BOOK_20250908020718",
+    "appointment_details": {
+      "doctor_id": "doc_001",
+      "date": "2025-09-08",
+      "time": "14:00",
+      "patient": "Patient",
+      "phone": "1234567890",
+      "status": "confirmed",
+      "created_at": "2025-09-08T02:07:18.639451"
+    },
+    "confirmation_message": "Appointment booked successfully. Booking ID: BOOK_20250908020718",
+    "reminder": "You will receive a reminder 24 hours before your appointment."
+  },
+  "notifications": [
+    {
+      "success": true,
+      "notification_id": "NOTIF_20250908020718",
+      "channel": "sms",
+      "recipient": "1234567890",
+      "message": "Appointment confirmed: Appointment booked successfully. Booking ID: BOOK_20250908020718",
+      "sent_at": "2025-09-08T02:07:18.639948",
+      "delivery_status": "delivered"
+    },
+    {
+      "success": true,
+      "notification_id": "NOTIF_20250908020718",
+      "channel": "email",
+      "recipient": "patient@example.com",
+      "message": "URGENT: Appointment booked successfully. Booking ID: BOOK_20250908020718 - Please arrive 15 minutes early",
+      "sent_at": "2025-09-08T02:07:18.640000",
+      "delivery_status": "delivered"
+    }
+  ],
+  "workflow_metadata": {
+    "duration_seconds": "2025-09-08 02:07:17.839107",
+    "current_step": "completed",
+    "completed": true,
+    "errors": [],
+    "warnings": [
+      "parse_symptoms: LLM parsing failed, using fallback parsing"
+    ]
+  },
+  "summary": {
+    "patient_input": "I have been having abdominal pain for the last 2 days with some nausea",
+    "current_step": "completed",
+    "workflow_duration": 0,
+    "has_errors": false,
+    "has_warnings": true,
+    "is_high_urgency": true,
+    "has_red_flags": true,
+    "workflow_completed": true
+  }
+}

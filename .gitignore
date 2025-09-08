@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Env
+.env
+.env.*
+*.env
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests/Reports
+coverage/
+htmlcov/
+.pytest_cache/
+
+# Notebooks
+*.ipynb_checkpoints
+
+# Build
+dist/
+build/
+*.egg-info/

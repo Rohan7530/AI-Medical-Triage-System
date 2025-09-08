@@ -1,0 +1,85 @@
+{
+  "patient_input": "I have the worst headache of my life with neck stiffness and fever",
+  "triage_assessment": {
+    "urgency_level": "high",
+    "condition": "shortness_of_breath",
+    "red_flags": [
+      "severe dyspnea",
+      "cyanosis",
+      "chest pain",
+      "fever"
+    ],
+    "differential_diagnosis": [
+      "asthma",
+      "COPD",
+      "pneumonia",
+      "PE",
+      "heart failure"
+    ],
+    "recommendation": "immediate_care",
+    "confidence_score": 0.8,
+    "reasoning": "Matched condition: shortness_of_breath with high urgency Red flags detected: ['neck stiffness', 'fever', 'neck stiffness', 'fever']",
+    "red_flags_found": [
+      "neck stiffness",
+      "fever",
+      "neck stiffness",
+      "fever"
+    ]
+  },
+  "recommended_doctors": [
+    {
+      "id": "doc_005",
+      "name": "Dr. Vikram Singh",
+      "specialty": "Pulmonology",
+      "hospital": "Medanta Hospital",
+      "location": {
+        "lat": 28.4595,
+        "lng": 77.0266
+      },
+      "availability": [
+        "10:00-18:00"
+      ],
+      "consultation_fee": 1000,
+      "rating": 4.5,
+      "languages": [
+        "English",
+        "Hindi",
+        "Punjabi"
+      ],
+      "experience_years": 14,
+      "distance_km": 8.0
+    }
+  ],
+  "selected_doctor": {
+    "id": "doc_005",
+    "name": "Dr. Vikram Singh",
+    "specialty": "Pulmonology",
+    "hospital": "Medanta Hospital",
+    "location": {
+      "lat": 28.4595,
+      "lng": 77.0266
+    },
+    "availability": [
+      "10:00-18:00"
+    ],
+    "consultation_fee": 1000,
+    "rating": 4.5,
+    "languages": [
+      "English",
+      "Hindi",
+      "Punjabi"
+    ],
+    "experience_years": 14,
+    "distance_km": 8.0
+  },
+  "emergency": true,
+  "workflow_metadata": {
+    "duration_seconds": 0.853022,
+    "current_step": "find_doctors",
+    "completed": true,
+    "errors": [],
+    "warnings": [
+      "parse_symptoms: LLM parsing failed, using fallback parsing"
+    ]
+  }
+}
