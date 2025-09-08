@@ -11,6 +11,36 @@ A comprehensive medical triage system that combines MCP (Model Context Protocol)
 - **Appointment System**: Booking and availability management
 - **Notification System**: Patient communication
 
+## Quick start (local)
+
+```bash
+python3.12 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+# Set env for LLM
+export USE_LLM=true
+export LLM_MODEL=qwen2.5:7b
+export LLM_BASE_URL=https://your-public-llm.example.com
+# Run frontend
+streamlit run frontend.py
+```
+
+## Deploy on Hugging Face Spaces (Docker SDK)
+
+1. Create a Space (SDK: Docker, Public).
+2. Push this repo (must include `Dockerfile`, `requirements.txt`, `frontend.py`).
+3. In Space → Settings → Variables and secrets, set:
+   - `USE_LLM=true`
+   - `LLM_MODEL=qwen2.5:7b`
+   - `LLM_BASE_URL=https://your-public-llm.example.com`
+4. Spaces will build and run the container. Open the Space URL.
+
+## Environment variables
+
+- `USE_LLM` (default `true`): set to `false` to force fallback parsing
+- `LLM_MODEL` (default `qwen2.5:7b`)
+- `LLM_BASE_URL` (required when `USE_LLM=true`)
+
 ## Project Structure
 
 ```
@@ -34,8 +64,10 @@ Medical_mcp/
 │       └── helpers.py
 ├── tests/
 ├── examples/
-├── requirements.txt
+├── frontend.py
 ├── main.py
+├── requirements.txt
+├── Dockerfile
 └── README.md
 ```
 
