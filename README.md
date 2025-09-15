@@ -1,6 +1,16 @@
+---
+title: Medical Triage System
+emoji: 🩺
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+---
 # Medical Triage MCP Server + LangGraph Integration
 
-A comprehensive medical triage system that combines MCP (Model Context Protocol) server capabilities with LangGraph workflows for intelligent patient assessment and appointment booking.
+## Summary
+
+The Medical Triage System is an intelligent platform designed to streamline patient assessment and healthcare resource allocation. By integrating a Model Context Protocol (MCP) server with advanced LangGraph workflows, the application automates the triage process from symptom intake to appointment booking. Patients can input their symptoms, which are then analyzed using a medical knowledge base and AI-powered reasoning. The system determines the urgency of each case, matches patients with suitable doctors or specialists, and manages appointment scheduling and notifications. Its modular architecture ensures scalability, maintainability, and easy integration with external large language models (LLMs) for enhanced natural language understanding. The platform is suitable for clinics, hospitals, and telemedicine providers seeking to optimize patient flow, reduce manual workload, and improve healthcare outcomes through intelligent automation.
 
 ## Features
 
